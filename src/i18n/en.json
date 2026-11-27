@@ -1,0 +1,10 @@
+{
+  "%n DexScreener names. The figure is the 6h move. Press 7. A boost is paid placement, not a rank.": {
+    "one": "%n DexScreener name. The figure is the 6h move. Press 7. A boost is paid placement, not a rank.",
+    "other": "%n DexScreener names. The figure is the 6h move. Press 7. A boost is paid placement, not a rank."
+  },
+  "%n signals": { "one": "%n signal", "other": "%n signals" },
+  "%n instruments": { "one": "%n instrument", "other": "%n instruments" },
+  "Dropped %n new instruments": { "one": "Dropped %n new instrument", "other": "Dropped %n new instruments" },
+  "%n more counted": { "one": "%n more counted", "other": "%n more counted" }
+}

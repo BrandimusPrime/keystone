@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Keystone
+Name[da]=Keystone
+Comment=Signal desk for every Databento market
+Comment[da]=Signalbord for alle Databento-markeder
+Exec=keystone
+Icon=keystone
+Terminal=false
+Categories=Office;
+StartupWMClass=keystone

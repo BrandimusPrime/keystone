@@ -1,0 +1,25 @@
+pkgname=keystone
+pkgver=0.2.0
+pkgrel=1
+pkgdesc='Signal desk that scans Databento markets on a cron loop'
+arch=('x86_64' 'aarch64')
+license=('MIT')
+depends=('python' 'qt6-base' 'qt6-declarative' 'qt6-wayland' 'xdg-desktop-portal')
+makedepends=('gcc' 'make')
+source=()
+sha256sums=()
+
+build() {
+  cd "$startdir/.."
+  ./bin/build
+}
+
+package() {
+  cd "$startdir/.."
+  install -Dm755 build/keystone "$pkgdir/usr/bin/keystone"
+  install -Dm755 "$startdir/../bin/keystone-research" "$pkgdir/usr/bin/keystone-research"
+  install -Dm644 "$startdir/../tools/keystone_research.py" "$pkgdir/usr/lib/keystone/keystone_research.py"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+  install -Dm644 "$startdir/keystone.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/keystone.svg"
+  install -Dm644 "$startdir/keystone.desktop" "$pkgdir/usr/share/applications/keystone.desktop"
+}

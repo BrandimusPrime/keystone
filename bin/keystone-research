@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+if [ -f "$ROOT/tools/keystone_research.py" ]; then
+    SCRIPT="$ROOT/tools/keystone_research.py"
+else
+    SCRIPT="/usr/lib/keystone/keystone_research.py"
+fi
+exec python3 "$SCRIPT" "$@"
